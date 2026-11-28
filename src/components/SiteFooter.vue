@@ -26,6 +26,7 @@ const product = [
                 <p class="label text-ash">{{ t.product }}</p>
                 <ul class="mt-4 space-y-2">
                     <li v-for="l in product" :key="l.href"><a :href="l.href" :class="linkClass">{{ l.label }}</a></li>
+                    <li><RouterLink to="/blog/" hreflang="en" :class="linkClass">{{ t.guides }}</RouterLink></li>
                 </ul>
             </nav>
             <nav :aria-label="t.legal" class="lg:col-span-3">

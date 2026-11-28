@@ -1,5 +1,6 @@
 import { copy, type Copy } from '../content'
 import { SITE_URL } from '../config'
+import { ARTICLES, articleUrl } from './blog'
 
 // llms.txt and Markdown copies of the landing pages, built from the same copy
 // as the HTML. vite.config.js writes them to dist/ after prerendering.
@@ -41,5 +42,7 @@ export function llmsTxt(): string {
         'Static codes hold the link inside the pattern, so scans never touch QRnomad servers. The site exists in English and German.',
         '## Pages',
         MARKDOWN_PAGES.map(p => `- [${p.title}](${SITE_URL}/${p.file}): ${p.t.seo.description}`).join('\n'),
+        '## Guides',
+        ARTICLES.map(a => `- [${a.title}](${articleUrl(a.slug)}): ${a.description}`).join('\n'),
     ].join('\n\n') + '\n'
 }

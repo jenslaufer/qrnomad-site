@@ -9,5 +9,7 @@ export const routes: RouteRecordRaw[] = [
     { path: '/impressum/', component: () => import('./pages/ImpressumPage.vue') },
     { path: '/datenschutz/', component: () => import('./pages/DatenschutzPage.vue') },
     { path: '/agb/', component: () => import('./pages/AgbPage.vue') },
+    { path: '/blog/', component: () => import('./pages/BlogIndexPage.vue') },
+    { path: '/blog/:slug/', component: () => import('./pages/BlogPostPage.vue'), props: true },
     { path: '/:pathMatch(.*)*', redirect: '/' },
 ]
