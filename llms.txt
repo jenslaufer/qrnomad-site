@@ -8,3 +8,11 @@ Static codes hold the link inside the pattern, so scans never touch QRnomad serv
 
 - [QRnomad (English)](https://qrnomad.com/index.md): Create a free QR code in seconds. No signup, no trial, no expiry date. Download PNG or SVG. Need to change the link after printing? Go dynamic.
 - [QRnomad (Deutsch)](https://qrnomad.com/de/index.md): Erstelle deinen QR-Code kostenlos: ohne Anmeldung, ohne Ablaufdatum, als PNG oder SVG. Link nach dem Druck ändern? Dynamisch für 199 €/Jahr.
+
+## Guides
+
+- [Static vs Dynamic QR Code: Which One Do You Need?](https://qrnomad.com/blog/static-vs-dynamic-qr-code/): Static QR codes are free and never expire. Dynamic codes let you change the link after printing. How each works and when to pick which.
+- [How to Make a QR Code That Doesn’t Expire](https://qrnomad.com/blog/qr-code-that-doesnt-expire/): Why some QR codes stop working after a trial, which codes never expire, and a checklist to make sure yours keeps working for years.
+- [Can You Edit a QR Code After Printing? Yes, If…](https://qrnomad.com/blog/edit-qr-code-after-printing/): You can change where a printed QR code leads only if it is dynamic, or if it points to a page you control. How to check yours and what to do.
+- [QR Code Expired? Why It Happens and How to Fix It](https://qrnomad.com/blog/qr-code-expired/): A printed QR code that suddenly shows "expired" or an upgrade page was a dynamic code on a trial or lapsed plan. What you can do now.
+- [QR Code Menu for Restaurants: A Practical Setup Guide](https://qrnomad.com/blog/qr-code-menu-restaurant/): How to set up a QR code menu that guests can scan and you can update without reprinting: format, hosting, print size and placement.
