@@ -70,7 +70,7 @@ The full comparison is in [static vs dynamic QR codes](/blog/static-vs-dynamic-q
 
 A dynamic code depends on the service that forwards it. Check three things:
 
-- **What happens when the plan ends.** Codes stop forwarding at some point with every provider. Look for warning emails and a grace period.
+- **What happens when the plan ends.** A dynamic code works only as long as its forwarding runs. Look for warning emails and a grace period.
 - **Automatic renewal.** Know whether you will be charged without being asked.
 - **Export.** Make sure you can download a list of your codes and where they lead.
 

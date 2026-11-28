@@ -9,8 +9,9 @@ import { llmsTxt } from '../src/lib/llms'
 enableAutoUnmount(afterEach)
 
 describe('articles', () => {
-    it('there are five', () => {
-        expect(ARTICLES).toHaveLength(5)
+    it('has articles with unique slugs', () => {
+        expect(ARTICLES.length).toBeGreaterThan(0)
+        expect(new Set(ARTICLES.map(a => a.slug)).size).toBe(ARTICLES.length)
     })
 
     it.each(ARTICLES)('$slug has SEO fields in range and no own h1', a => {

@@ -30,7 +30,7 @@ Because the printed code only holds the short address, the service can change wh
 
 That forwarding step also allows scan statistics: how many scans per day, roughly from which country, on which kind of device.
 
-The trade-off: the forwarding runs on the service's servers, and the service charges for it. When the plan ends, the forwarding stops, and the printed code stops leading anywhere useful. That is true for every dynamic QR provider, because it is how the technology works.
+The trade-off: the forwarding runs on the service's servers, and the service charges for it. When the plan ends, the forwarding stops, and the printed code stops leading anywhere useful.
 
 ## Static vs dynamic at a glance
 
