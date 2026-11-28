@@ -22,6 +22,7 @@ defineProps<{ t: Copy['faq'] }>()
                     </summary>
                     <div class="max-w-measure space-y-2 pb-8">
                         <p v-for="p in item.a" :key="p">{{ p }}</p>
+                        <p v-if="item.more"><RouterLink :to="item.more.href" class="link">{{ item.more.label }}</RouterLink></p>
                     </div>
                 </details>
             </div>

@@ -65,3 +65,12 @@ describe('landing page', () => {
         expect(wrapper.find('footer').find('a[href="/blog/"]').exists()).toBe(true)
     })
 })
+
+describe('landing page FAQ', () => {
+    it('links articles from the answers, and only existing ones', async () => {
+        const { wrapper } = await mountRoute('/')
+        const hrefs = wrapper.find('#faq').findAll('a').map(a => a.attributes('href'))
+        expect(hrefs.length).toBeGreaterThanOrEqual(4)
+        for (const h of hrefs) expect(ARTICLES.map(a => `/blog/${a.slug}/`)).toContain(h)
+    })
+})

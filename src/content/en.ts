@@ -110,17 +110,17 @@ export const en: Copy = {
         title: 'Straight answers.',
         items: [
             { q: 'Is the free QR code really free?', a: ['Yes. No account, no trial, no credit card. You download the file, and it’s yours. A small “qrnomad.com” caption sits under the code; you see it in the preview. Editable codes come without it.'] },
-            { q: 'Will my free code ever stop working?', a: ['No. A static code holds your link inside the pattern itself. When someone scans it, their phone opens your link directly. Our servers are not involved, so we can’t switch it off. It only stops working if the page it links to goes offline.'] },
+            { q: 'Will my free code ever stop working?', a: ['No. A static code holds your link inside the pattern itself. When someone scans it, their phone opens your link directly. Our servers are not involved, so we can’t switch it off. It only stops working if the page it links to goes offline.'], more: { href: '/blog/qr-code-that-doesnt-expire/', label: 'How to make a QR code that doesn’t expire' } },
             { q: 'What’s the difference between static and dynamic?', a: [
                 'A static code holds your link directly. It’s free and works forever, but the link is fixed once printed.',
                 'A dynamic code holds a fixed QRnomad address that forwards to your link. You can change the link anytime and see scan stats. That forwarding is what the plan pays for.',
-            ] },
-            { q: 'Can I turn a free code into an editable one later?', a: ['No. The link is baked into a static code. If your link might change, make the code editable before you print.'] },
+            ], more: { href: '/blog/static-vs-dynamic-qr-code/', label: 'Static vs dynamic QR codes in detail' } },
+            { q: 'Can I turn a free code into an editable one later?', a: ['No. The link is baked into a static code. If your link might change, make the code editable before you print.'], more: { href: '/blog/edit-qr-code-after-printing/', label: 'Editing a QR code after printing: your options' } },
             { q: 'What happens to my dynamic codes if I don’t renew?', a: [
                 'They stop forwarding when your paid year ends. That’s how dynamic codes work everywhere: the printed code points to our address, and the forwarding runs as long as your plan does.',
                 'We won’t surprise you. There is no automatic renewal: we email you 30 and 7 days before your year ends, and for 30 days after that your codes show a notice with your link. You can export all your codes and their destination links anytime.',
                 'If a code must work forever without a plan, use a free static code that points to a page you control.',
-            ] },
+            ], more: { href: '/blog/qr-code-expired/', label: 'Why QR codes expire and how to fix it' } },
             { q: 'Is there a monthly plan or a free trial?', a: ['No. There’s one plan: $199, paid once a year. No trial that quietly turns into a subscription. No automatic upgrade to a bigger plan. You see the price before you pay, and that’s the price you pay.'] },
             { q: 'What does “unlimited, fair use” mean?', a: ['Create as many dynamic codes as your business needs. Fair use rules out abuse, not normal business use.'] },
             { q: 'What do the scan stats show?', a: ['How many scans you get per day, roughly where they come from, and which kind of device.'] },

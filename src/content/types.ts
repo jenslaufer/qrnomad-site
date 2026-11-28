@@ -34,7 +34,7 @@ export interface Copy {
         free: Plan & { limit: string }
         paid: Plan & { tag: string; note: string }
     }
-    faq: { kicker: string; title: string; items: { q: string; a: string[] }[] }
+    faq: { kicker: string; title: string; items: { q: string; a: string[]; more?: { href: string; label: string } }[] }
     final: { title: string; body: string; cta: string }
     footer: {
         tagline: string; product: string; legal: string
