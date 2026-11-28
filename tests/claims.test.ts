@@ -2,6 +2,7 @@ import { describe, it, expect, afterEach } from 'vitest'
 import { enableAutoUnmount } from '@vue/test-utils'
 import { renderSSRHead } from '@unhead/vue/server'
 import { mountRoute } from './helpers'
+import { PAGES } from '../src/pages.js'
 
 enableAutoUnmount(afterEach)
 
@@ -9,7 +10,7 @@ enableAutoUnmount(afterEach)
 // still carries [TODO] notes. Neither may reach a rendered page.
 const FORBIDDEN = ['35 €', '35 €', '$35', '[TODO', 'TODO']
 
-describe.each(['/', '/de/', '/impressum/', '/datenschutz/', '/agb/'])('page %s', path => {
+describe.each(PAGES)('page %s', path => {
     it('has no unverified competitor claim and no placeholder', async () => {
         const { wrapper, head } = await mountRoute(path)
         const html = wrapper.html() + JSON.stringify(await renderSSRHead(head))
