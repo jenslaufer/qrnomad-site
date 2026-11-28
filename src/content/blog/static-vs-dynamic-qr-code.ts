@@ -6,7 +6,7 @@ export default {
     description: 'Static QR codes are free and never expire. Dynamic codes let you change the link after printing. How each works and when to pick which.',
     date: '2026-11-28',
     body: `
-Every QR code generator asks the same question sooner or later: static or dynamic? The answer decides two things. Whether you can change the link after printing, and whether the code keeps working when you stop paying.
+Before you print a QR code, one question matters: static or dynamic? The answer decides two things. Whether you can change the link after printing, and whether the code keeps working when you stop paying.
 
 Here is how both work, and a simple rule for picking one.
 
